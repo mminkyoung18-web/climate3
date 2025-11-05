@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>그린파이 | 청소년이 만든 가장 푸른 변화</title>
+  <style>
+    /* 기본 세팅 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      color: #2e3a2f;
+      background-color: #f6f8f5;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(8px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      color: #1b5e20;
+    }
+
+    nav a {
+      margin-left: 1rem;
+      text-decoration: none;
+      color: #2e3a2f;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #43a047;
+    }
+
+    section {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 3rem;
+      text-align: center;
+      transition: background 0.8s ease-in-out;
+    }
+
+    section h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+      color: #1b5e20;
+    }
+
+    section p {
+      max-width: 800px;
+      font-size: 1.1rem;
+      color: #2e3a2f;
+    }
+
+    /* 섹션 배경 색상 */
+    #home { background: linear-gradient(to bottom right, #dfffe0, #e8f5e9); }
+    #about { background: linear-gradient(to bottom right, #f1f8e9, #f9fff5); }
+    #project { background: linear-gradient(to bottom right, #e8f5e9, #f1f8e9); }
+    #story { background: linear-gradient(to bottom right, #e0f2f1, #f9fff5); }
+    #contact { background: linear-gradient(to bottom right, #dcedc8, #f1f8e9); }
+
+    footer {
+      background: #2e3a2f;
+      color: #d9e8d5;
+      text-align: center;
+      padding: 1rem 0;
+      font-size: 0.9rem;
+    }
+
+    /* 버튼 스타일 */
+    .btn {
+      background: #43a047;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 25px;
+      text-decoration: none;
+      margin-top: 1.5rem;
+      display: inline-block;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #388e3c;
+    }
+
+    /* 부드러운 등장 애니메이션 */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 1s ease;
+    }
+
+    .fade-in.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌿 그린파이 GreenFi</h1>
+    <nav>
+      <a href="#home">홈</a>
+      <a href="#about">소개</a>
+      <a href="#project">핵심활동</a>
+      <a href="#story">뉴스/스토리</a>
+      <a href="#contact">후원·문의</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="fade-in">
+      <h2>청소년이 만든 가장 푸른 변화</h2>
+      <p>그린파이는 청소년이 주도하는 탄소중립 실천 재단입니다.<br>
+      우리 세대가 만들어가는 지속 가능한 지구를 위해 함께해요.</p>
+      <a href="#about" class="btn">자세히 보기</a>
+    </section>
+
+    <section id="about" class="fade-in">
+      <h2>그린파이 소개</h2>
+      <p>그린파이는 Green(자연) + Friendly(친구) 의 뜻을 담고 있습니다.<br>
+      청소년들이 일상 속에서 환경을 지키는 실천을 확산시키기 위해 만들어진 비영리 재단으로,<br>
+      지구와 친구가 되는 문화를 전파합니다.</p>
+    </section>
+
+    <section id="project" class="fade-in">
+      <h2>청소년 탄소중립 실천 프로젝트</h2>
+      <p>우리는 학교, 지역사회, 온라인을 중심으로 다양한 탄소중립 캠페인을 전개합니다.<br>
+      🌱 플로깅 챌린지<br>
+      🌿 일회용품 줄이기 실험<br>
+      ☀️ 친환경 생활 습관 나누기<br>
+      🚲 대중교통 이용 독려</p>
+      <a href="#contact" class="btn">참여하기</a>
+    </section>
+
+    <section id="story" class="fade-in">
+      <h2>그린파이 뉴스 / 스토리</h2>
+      <p>📢 새싹학교와 함께한 ‘지구를 위한 한 걸음’ 캠페인 성공!<br>
+      🌍 플라스틱 제로 챌린지에 전국 20개 학교 참여<br>
+      🌸 봄맞이 업사이클링 전시회 개최 예정</p>
+    </section>
+
+    <section id="contact" class="fade-in">
+      <h2>후원 및 문의</h2>
+      <p>그린파이는 여러분의 관심과 참여로 성장합니다.<br>
+      후원, 협력 제안, 취재 요청 등은 아래 메일로 연락해주세요.<br><br>
+      📧 greenfi.foundation@gmail.com</p>
+      <a href="#home" class="btn">맨 위로</a>
+    </section>
+  </main>
+
+  <footer>
+    이 홈페이지의 지적 소유권은 그린파이 재단에 있습니다. © 2025 GreenFi Foundation
+  </footer>
+
+  <script>
+    // 스크롤 시 부드러운 등장 효과
+    const sections = document.querySelectorAll('.fade-in');
+    const options = { threshold: 0.3 };
+
+    const observer = new IntersectionObserver(function(entries, observer) {
+      entries.forEach(entry => {
+        if(entry.isIntersecting) {
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, options);
+
+    sections.forEach(section => {
+      observer.observe(section);
+    });
+  </script>
+</body>
+</html>
